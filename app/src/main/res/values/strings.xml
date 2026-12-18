@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">NewsFrame</string>
+    <string name="studio_subtitle">অটো নিউজ ভিডিও স্টুডিও</string>
+    <string name="tab_studio">স্টুডিও</string>
+    <string name="tab_channels">৫টি চ্যানেল</string>
+    <string name="tab_exports">এক্সপোর্ট</string>
+    <string name="select_video_title">নিউজ ভিডিও ইনপুট করুন</string>
+    <string name="select_video_hint">আপনার মূল নিউজ ভিডিও বাছাই করুন—ফ্রেইম অটোমেটিক উপরে বসে যাবে</string>
+    <string name="pick_video_cta">ভিডিও বাছাই করুন</string>
+    <string name="change_video_cta">ভিডিও পরিবর্তন</string>
+    <string name="load_demo_assets_cta">ডেমো ভিডিও ও ফ্রেইম লোড</string>
+    <string name="export_batch_cta">নির্বাচিত চ্যানেল এক্সপোর্ট করুন</string>
+</resources>

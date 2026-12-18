@@ -1,0 +1,6 @@
+{
+  "name": "NewsFrame",
+  "description": "Automated multi-channel news video framing and batch logo overlay studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
